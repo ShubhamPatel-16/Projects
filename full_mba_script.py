@@ -24,7 +24,7 @@ te = TransactionEncoder()
 te_ary = te.fit(baskets).transform(baskets)
 one_hot_df = pd.DataFrame(te_ary, columns=te.columns_)
 
-# Exploratory Data Analysis
+# Exploratory Data Analysis.
 print(f"Total Transactions: {df['TransactionID'].nunique()}")
 print(f"Unique Products: {df['Item'].nunique()}")
 
